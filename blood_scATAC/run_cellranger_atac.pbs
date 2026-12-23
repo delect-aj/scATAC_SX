@@ -1,0 +1,42 @@
+#!/bin/bash
+#PBS -N cr_atac_count
+#PBS -q normal
+#PBS -l nodes=1:ppn=48
+#PBS -l walltime=240:00:00
+#PBS -j oe
+#PBS -o cr_atac_count.pbs.log
+
+mkdir -p "$PBS_O_WORKDIR/cellranger_out"
+cd "$PBS_O_WORKDIR/cellranger_out"
+
+software_path="/public/home/Shenglab/Softwares/cellranger-atac-2.1.0"
+reference="/public/home/Shenglab/DataShare/Reference/refdata-cellranger-arc-mm10-2020-A-2.0.0"
+rawdata="/public/home/Shenglab/DataShare/ToYuanjiaqi/LN_blood_snATAC"
+
+# for sample in PBMC_MM10_3 PBMC_MN10_21 PBMC_MS10_10; do
+#    ${software_path}/cellranger-atac count \
+#         --id="$sample" \
+#        --fastqs="$rawdata/$sample" \
+#        --sample="$sample" \
+#        --reference=/${reference} \
+#        --localcores=48 \
+#        --localmem=220 \
+#        --disable-ui
+# done
+
+
+for pair in MLP3182:MMLPB3182 \
+            MLP4184:MML-4184-AT-snATAC-lib \
+            NLP11:MNLP1-1-ATAC \
+            NLP13:MNLP1-3AT-ATAC \
+            SLP4189:MSL-4189-snATAC-lib \
+            SLP71:MSLP7-1AT-ATAC; do
+    ${software_path}/cellranger-atac count \
+        --id="${pair%%:*}_atac" \
+        --fastqs="$rawdata/${pair%%:*}" \
+        --sample="${pair#*:}" \
+        --reference="$reference" \
+        --localcores=48 \
+        --localmem=220 \
+        --disable-ui
+done

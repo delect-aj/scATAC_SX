@@ -1,0 +1,11 @@
+sample	tissue	stage	batch	fragments
+MLP3182	blood	moderate	Old	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/MLP3182_atac/outs/fragments.tsv.gz
+MLP4184	blood	moderate	Old	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/MLP4184_atac/outs/fragments.tsv.gz
+NLP11	blood	mild	Old	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/NLP11_atac/outs/fragments.tsv.gz
+NLP13	blood	mild	Old	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/NLP13_atac/outs/fragments.tsv.gz
+SLP4189	blood	severe	Old	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/SLP4189_atac/outs/fragments.tsv.gz
+SLP71	blood	severe	Old	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/SLP71_atac/outs/fragments.tsv.gz
+PBMC_MM10_3	blood	moderate	New	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/PBMC_MM10_3/outs/fragments.tsv.gz
+PBMC_MN10_21	blood	mild	New	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/PBMC_MN10_21/outs/fragments.tsv.gz
+PBMC_MS10_10	blood	severe	New	/public/home/dongb/kidney_blood_analysis/blood_scATAC/cellranger_out/PBMC_MS10_10/outs/fragments.tsv.gz
+
